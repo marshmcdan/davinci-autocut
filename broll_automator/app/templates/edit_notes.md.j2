@@ -1,0 +1,10 @@
+# {{ project.title }} Edit Notes
+
+{% for item in notes %}
+## {{ item.segment_id }}
+
+Text: {{ item.segment_text }}
+
+{{ item.note }}
+
+{% endfor %}

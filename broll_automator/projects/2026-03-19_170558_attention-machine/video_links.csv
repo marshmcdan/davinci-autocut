@@ -1,0 +1,7 @@
+segment_id,query_id,source_name,result_type,title,url,score
+SEG01,SEG01_visual_literal,pexels,video,Ritual stock clip,https://example.com/pexels/ritual-silence-platforms-people-outrage-outrage-stock-footag/clip-1,8.5
+SEG01,SEG01_visual_symbolic,pexels,video,Ritual stock clip,https://example.com/pexels/measurable-outrage-platforms-people-outrage-outrage-symbolic/clip-1,4.5
+SEG01,SEG01_platform_specific,pexels,video,Ritual stock clip,https://example.com/pexels/platforms-people-outrage-outrage-editorial-visual-reference/clip-1,4.5
+SEG01,SEG01_visual_literal,pexels,video,Ritual slow motion sequence,https://example.com/pexels/ritual-silence-platforms-people-outrage-outrage-stock-footag/clip-2,3.5
+SEG01,SEG01_visual_symbolic,pexels,video,Ritual slow motion sequence,https://example.com/pexels/measurable-outrage-platforms-people-outrage-outrage-symbolic/clip-2,1.5
+SEG01,SEG01_platform_specific,pexels,video,Ritual slow motion sequence,https://example.com/pexels/platforms-people-outrage-outrage-editorial-visual-reference/clip-2,1.5

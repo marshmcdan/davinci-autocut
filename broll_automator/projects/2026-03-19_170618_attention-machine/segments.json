@@ -1,0 +1,35 @@
+[
+  {
+    "segment_id": "SEG01",
+    "order": 1,
+    "text": "Platforms reward outrage because outrage is measurable. People are starving for silence, place, and ritual.",
+    "entities": {
+      "organizations": [
+        "Platforms",
+        "People"
+      ],
+      "platforms": [],
+      "places": [],
+      "repeated_terms": [
+        "outrage"
+      ]
+    },
+    "visual_motifs": [
+      "ritual",
+      "silence"
+    ],
+    "abstract_topics": [
+      "outrage",
+      "platforms",
+      "ritual",
+      "silence"
+    ],
+    "tone_words": [
+      "measurable",
+      "outrage",
+      "ritual",
+      "silence",
+      "starving"
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+segment_id,query_id,source_name,result_type,title,url,score
+SEG01,SEG01_factual,web_search,webpage,Platforms People Outrage Outrage Explainer Background essay overview,https://example.com/web_search/platforms-people-outrage-outrage-explainer-background-contex/essay-overview,18.7
+SEG01,SEG01_context,web_search,webpage,Platforms People Outrage Outrage History Timeline essay overview,https://example.com/web_search/platforms-people-outrage-outrage-history-timeline-references/essay-overview,18.7
+SEG01,SEG01_factual,web_search,webpage,Platforms People Outrage Outrage Explainer Background research roundup,https://example.com/web_search/platforms-people-outrage-outrage-explainer-background-contex/research-roundup,17.2
+SEG01,SEG01_context,web_search,webpage,Platforms People Outrage Outrage History Timeline research roundup,https://example.com/web_search/platforms-people-outrage-outrage-history-timeline-references/research-roundup,17.2
+SEG01,SEG01_factual,news_search,article,Platforms People Outrage Outrage Explainer Background in the headlines,https://example.com/news_search/platforms-people-outrage-outrage-explainer-background-contex/headlines,17.1
+SEG01,SEG01_context,news_search,article,Platforms People Outrage Outrage History Timeline in the headlines,https://example.com/news_search/platforms-people-outrage-outrage-history-timeline-references/headlines,17.1
+SEG01,SEG01_factual,news_search,article,Why platforms people outrage outrage explainer background keeps escalating,https://example.com/news_search/platforms-people-outrage-outrage-explainer-background-contex/feature,15.6
+SEG01,SEG01_context,news_search,article,Why platforms people outrage outrage history timeline keeps escalating,https://example.com/news_search/platforms-people-outrage-outrage-history-timeline-references/feature,15.6

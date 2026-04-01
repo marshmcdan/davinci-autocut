@@ -1,0 +1,602 @@
+[
+  {
+    "result_id": "SEG01_factual_web_search_1",
+    "segment_id": "SEG01",
+    "query_id": "SEG01_factual",
+    "query_type": "factual",
+    "source_name": "web_search",
+    "result_type": "webpage",
+    "title": "Platforms People Outrage Outrage Explainer Background essay overview",
+    "url": "https://example.com/web_search/platforms-people-outrage-outrage-explainer-background-contex/essay-overview",
+    "snippet": "Background webpage covering platforms people outrage outrage explainer background and why it matters for the segment.",
+    "creator": "Web_Search Mock",
+    "license": "Mock Use Only",
+    "published_at": null,
+    "score": 18.7,
+    "tags": [],
+    "raw_payload": {
+      "mock": true,
+      "connector": "web_search"
+    }
+  },
+  {
+    "result_id": "SEG01_context_web_search_1",
+    "segment_id": "SEG01",
+    "query_id": "SEG01_context",
+    "query_type": "context",
+    "source_name": "web_search",
+    "result_type": "webpage",
+    "title": "Platforms People Outrage Outrage History Timeline essay overview",
+    "url": "https://example.com/web_search/platforms-people-outrage-outrage-history-timeline-references/essay-overview",
+    "snippet": "Background webpage covering platforms people outrage outrage history timeline and why it matters for the segment.",
+    "creator": "Web_Search Mock",
+    "license": "Mock Use Only",
+    "published_at": null,
+    "score": 18.7,
+    "tags": [],
+    "raw_payload": {
+      "mock": true,
+      "connector": "web_search"
+    }
+  },
+  {
+    "result_id": "SEG01_factual_web_search_2",
+    "segment_id": "SEG01",
+    "query_id": "SEG01_factual",
+    "query_type": "factual",
+    "source_name": "web_search",
+    "result_type": "webpage",
+    "title": "Platforms People Outrage Outrage Explainer Background research roundup",
+    "url": "https://example.com/web_search/platforms-people-outrage-outrage-explainer-background-contex/research-roundup",
+    "snippet": "Collection of explainers, essays, and referenced material.",
+    "creator": "Web_Search Mock",
+    "license": "Mock Use Only",
+    "published_at": null,
+    "score": 17.2,
+    "tags": [],
+    "raw_payload": {
+      "mock": true,
+      "connector": "web_search"
+    }
+  },
+  {
+    "result_id": "SEG01_context_web_search_2",
+    "segment_id": "SEG01",
+    "query_id": "SEG01_context",
+    "query_type": "context",
+    "source_name": "web_search",
+    "result_type": "webpage",
+    "title": "Platforms People Outrage Outrage History Timeline research roundup",
+    "url": "https://example.com/web_search/platforms-people-outrage-outrage-history-timeline-references/research-roundup",
+    "snippet": "Collection of explainers, essays, and referenced material.",
+    "creator": "Web_Search Mock",
+    "license": "Mock Use Only",
+    "published_at": null,
+    "score": 17.2,
+    "tags": [],
+    "raw_payload": {
+      "mock": true,
+      "connector": "web_search"
+    }
+  },
+  {
+    "result_id": "SEG01_factual_news_search_1",
+    "segment_id": "SEG01",
+    "query_id": "SEG01_factual",
+    "query_type": "factual",
+    "source_name": "news_search",
+    "result_type": "article",
+    "title": "Platforms People Outrage Outrage Explainer Background in the headlines",
+    "url": "https://example.com/news_search/platforms-people-outrage-outrage-explainer-background-contex/headlines",
+    "snippet": "Reported article angle tied to current events and public discussion.",
+    "creator": "News_Search Mock",
+    "license": "Mock Use Only",
+    "published_at": null,
+    "score": 17.1,
+    "tags": [],
+    "raw_payload": {
+      "mock": true,
+      "connector": "news_search"
+    }
+  },
+  {
+    "result_id": "SEG01_context_news_search_1",
+    "segment_id": "SEG01",
+    "query_id": "SEG01_context",
+    "query_type": "context",
+    "source_name": "news_search",
+    "result_type": "article",
+    "title": "Platforms People Outrage Outrage History Timeline in the headlines",
+    "url": "https://example.com/news_search/platforms-people-outrage-outrage-history-timeline-references/headlines",
+    "snippet": "Reported article angle tied to current events and public discussion.",
+    "creator": "News_Search Mock",
+    "license": "Mock Use Only",
+    "published_at": null,
+    "score": 17.1,
+    "tags": [],
+    "raw_payload": {
+      "mock": true,
+      "connector": "news_search"
+    }
+  },
+  {
+    "result_id": "SEG01_factual_news_search_2",
+    "segment_id": "SEG01",
+    "query_id": "SEG01_factual",
+    "query_type": "factual",
+    "source_name": "news_search",
+    "result_type": "article",
+    "title": "Why platforms people outrage outrage explainer background keeps escalating",
+    "url": "https://example.com/news_search/platforms-people-outrage-outrage-explainer-background-contex/feature",
+    "snippet": "Feature-style article inspired by SEG01.",
+    "creator": "News_Search Mock",
+    "license": "Mock Use Only",
+    "published_at": null,
+    "score": 15.6,
+    "tags": [],
+    "raw_payload": {
+      "mock": true,
+      "connector": "news_search"
+    }
+  },
+  {
+    "result_id": "SEG01_context_news_search_2",
+    "segment_id": "SEG01",
+    "query_id": "SEG01_context",
+    "query_type": "context",
+    "source_name": "news_search",
+    "result_type": "article",
+    "title": "Why platforms people outrage outrage history timeline keeps escalating",
+    "url": "https://example.com/news_search/platforms-people-outrage-outrage-history-timeline-references/feature",
+    "snippet": "Feature-style article inspired by SEG01.",
+    "creator": "News_Search Mock",
+    "license": "Mock Use Only",
+    "published_at": null,
+    "score": 15.6,
+    "tags": [],
+    "raw_payload": {
+      "mock": true,
+      "connector": "news_search"
+    }
+  },
+  {
+    "result_id": "SEG01_platform_specific_internet_archive_1",
+    "segment_id": "SEG01",
+    "query_id": "SEG01_platform_specific",
+    "query_type": "platform_specific",
+    "source_name": "internet_archive",
+    "result_type": "archive",
+    "title": "Platforms People Outrage Outrage Editorial archive collection",
+    "url": "https://example.com/internet_archive/platforms-people-outrage-outrage-editorial-visual-reference/collection",
+    "snippet": "Archival collection that may contain long-tail reference material.",
+    "creator": "Internet_Archive Mock",
+    "license": "Mock Use Only",
+    "published_at": null,
+    "score": 15.55,
+    "tags": [],
+    "raw_payload": {
+      "mock": true,
+      "connector": "internet_archive"
+    }
+  },
+  {
+    "result_id": "SEG01_platform_specific_internet_archive_2",
+    "segment_id": "SEG01",
+    "query_id": "SEG01_platform_specific",
+    "query_type": "platform_specific",
+    "source_name": "internet_archive",
+    "result_type": "archive",
+    "title": "Platforms People Outrage Outrage Editorial historical footage",
+    "url": "https://example.com/internet_archive/platforms-people-outrage-outrage-editorial-visual-reference/historical-footage",
+    "snippet": "Archive entry that could inspire documentary texture or cited references.",
+    "creator": "Internet_Archive Mock",
+    "license": "Mock Use Only",
+    "published_at": null,
+    "score": 13.55,
+    "tags": [],
+    "raw_payload": {
+      "mock": true,
+      "connector": "internet_archive"
+    }
+  },
+  {
+    "result_id": "SEG01_context_internet_archive_1",
+    "segment_id": "SEG01",
+    "query_id": "SEG01_context",
+    "query_type": "context",
+    "source_name": "internet_archive",
+    "result_type": "archive",
+    "title": "Platforms People Outrage Outrage History archive collection",
+    "url": "https://example.com/internet_archive/platforms-people-outrage-outrage-history-timeline-references/collection",
+    "snippet": "Archival collection that may contain long-tail reference material.",
+    "creator": "Internet_Archive Mock",
+    "license": "Mock Use Only",
+    "published_at": null,
+    "score": 13.55,
+    "tags": [],
+    "raw_payload": {
+      "mock": true,
+      "connector": "internet_archive"
+    }
+  },
+  {
+    "result_id": "SEG01_context_internet_archive_2",
+    "segment_id": "SEG01",
+    "query_id": "SEG01_context",
+    "query_type": "context",
+    "source_name": "internet_archive",
+    "result_type": "archive",
+    "title": "Platforms People Outrage Outrage History historical footage",
+    "url": "https://example.com/internet_archive/platforms-people-outrage-outrage-history-timeline-references/historical-footage",
+    "snippet": "Archive entry that could inspire documentary texture or cited references.",
+    "creator": "Internet_Archive Mock",
+    "license": "Mock Use Only",
+    "published_at": null,
+    "score": 13.55,
+    "tags": [],
+    "raw_payload": {
+      "mock": true,
+      "connector": "internet_archive"
+    }
+  },
+  {
+    "result_id": "SEG01_visual_literal_pexels_1",
+    "segment_id": "SEG01",
+    "query_id": "SEG01_visual_literal",
+    "query_type": "visual_literal",
+    "source_name": "pexels",
+    "result_type": "video",
+    "title": "Ritual stock clip",
+    "url": "https://example.com/pexels/ritual-silence-platforms-people-outrage-outrage-stock-footag/clip-1",
+    "snippet": "Short b-roll clip suitable for pacing, texture, and scene transitions.",
+    "creator": "Pexels Mock",
+    "license": "Mock Use Only",
+    "published_at": null,
+    "score": 8.5,
+    "tags": [],
+    "raw_payload": {
+      "mock": true,
+      "connector": "pexels"
+    }
+  },
+  {
+    "result_id": "SEG01_platform_specific_wikimedia_1",
+    "segment_id": "SEG01",
+    "query_id": "SEG01_platform_specific",
+    "query_type": "platform_specific",
+    "source_name": "wikimedia",
+    "result_type": "image",
+    "title": "Outrage archival image",
+    "url": "https://example.com/wikimedia/platforms-people-outrage-outrage-editorial-visual-reference/archive-image",
+    "snippet": "Reference image with documentary feel and provenance-friendly framing.",
+    "creator": "Wikimedia Mock",
+    "license": "Mock Use Only",
+    "published_at": null,
+    "score": 8.45,
+    "tags": [],
+    "raw_payload": {
+      "mock": true,
+      "connector": "wikimedia"
+    }
+  },
+  {
+    "result_id": "SEG01_platform_specific_wikimedia_2",
+    "segment_id": "SEG01",
+    "query_id": "SEG01_platform_specific",
+    "query_type": "platform_specific",
+    "source_name": "wikimedia",
+    "result_type": "image",
+    "title": "Outrage public domain visual",
+    "url": "https://example.com/wikimedia/platforms-people-outrage-outrage-editorial-visual-reference/public-domain",
+    "snippet": "Public-domain style illustration or historical image stand-in.",
+    "creator": "Wikimedia Mock",
+    "license": "Mock Use Only",
+    "published_at": null,
+    "score": 6.95,
+    "tags": [],
+    "raw_payload": {
+      "mock": true,
+      "connector": "wikimedia"
+    }
+  },
+  {
+    "result_id": "SEG01_factual_wikimedia_1",
+    "segment_id": "SEG01",
+    "query_id": "SEG01_factual",
+    "query_type": "factual",
+    "source_name": "wikimedia",
+    "result_type": "image",
+    "title": "Outrage archival image",
+    "url": "https://example.com/wikimedia/platforms-people-outrage-outrage-explainer-background-contex/archive-image",
+    "snippet": "Reference image with documentary feel and provenance-friendly framing.",
+    "creator": "Wikimedia Mock",
+    "license": "Mock Use Only",
+    "published_at": null,
+    "score": 6.45,
+    "tags": [],
+    "raw_payload": {
+      "mock": true,
+      "connector": "wikimedia"
+    }
+  },
+  {
+    "result_id": "SEG01_visual_literal_wikimedia_1",
+    "segment_id": "SEG01",
+    "query_id": "SEG01_visual_literal",
+    "query_type": "visual_literal",
+    "source_name": "wikimedia",
+    "result_type": "image",
+    "title": "Outrage archival image",
+    "url": "https://example.com/wikimedia/ritual-silence-platforms-people-outrage-outrage-stock-footag/archive-image",
+    "snippet": "Reference image with documentary feel and provenance-friendly framing.",
+    "creator": "Wikimedia Mock",
+    "license": "Mock Use Only",
+    "published_at": null,
+    "score": 6.45,
+    "tags": [],
+    "raw_payload": {
+      "mock": true,
+      "connector": "wikimedia"
+    }
+  },
+  {
+    "result_id": "SEG01_platform_specific_unsplash_1",
+    "segment_id": "SEG01",
+    "query_id": "SEG01_platform_specific",
+    "query_type": "platform_specific",
+    "source_name": "unsplash",
+    "result_type": "image",
+    "title": "Ritual photograph",
+    "url": "https://example.com/unsplash/platforms-people-outrage-outrage-editorial-visual-reference/photo-1",
+    "snippet": "Still image reference with clean editorial composition.",
+    "creator": "Unsplash Mock",
+    "license": "Mock Use Only",
+    "published_at": null,
+    "score": 5.5,
+    "tags": [],
+    "raw_payload": {
+      "mock": true,
+      "connector": "unsplash"
+    }
+  },
+  {
+    "result_id": "SEG01_visual_literal_unsplash_2",
+    "segment_id": "SEG01",
+    "query_id": "SEG01_visual_literal",
+    "query_type": "visual_literal",
+    "source_name": "unsplash",
+    "result_type": "image",
+    "title": "Ritual in natural light",
+    "url": "https://example.com/unsplash/ritual-silence-platforms-people-outrage-outrage-stock-footag/photo-2",
+    "snippet": "Alternate still option with calmer mood and wider framing.",
+    "creator": "Unsplash Mock",
+    "license": "Mock Use Only",
+    "published_at": null,
+    "score": 5.0,
+    "tags": [],
+    "raw_payload": {
+      "mock": true,
+      "connector": "unsplash"
+    }
+  },
+  {
+    "result_id": "SEG01_factual_wikimedia_2",
+    "segment_id": "SEG01",
+    "query_id": "SEG01_factual",
+    "query_type": "factual",
+    "source_name": "wikimedia",
+    "result_type": "image",
+    "title": "Outrage public domain visual",
+    "url": "https://example.com/wikimedia/platforms-people-outrage-outrage-explainer-background-contex/public-domain",
+    "snippet": "Public-domain style illustration or historical image stand-in.",
+    "creator": "Wikimedia Mock",
+    "license": "Mock Use Only",
+    "published_at": null,
+    "score": 4.95,
+    "tags": [],
+    "raw_payload": {
+      "mock": true,
+      "connector": "wikimedia"
+    }
+  },
+  {
+    "result_id": "SEG01_visual_literal_wikimedia_2",
+    "segment_id": "SEG01",
+    "query_id": "SEG01_visual_literal",
+    "query_type": "visual_literal",
+    "source_name": "wikimedia",
+    "result_type": "image",
+    "title": "Outrage public domain visual",
+    "url": "https://example.com/wikimedia/ritual-silence-platforms-people-outrage-outrage-stock-footag/public-domain",
+    "snippet": "Public-domain style illustration or historical image stand-in.",
+    "creator": "Wikimedia Mock",
+    "license": "Mock Use Only",
+    "published_at": null,
+    "score": 4.95,
+    "tags": [],
+    "raw_payload": {
+      "mock": true,
+      "connector": "wikimedia"
+    }
+  },
+  {
+    "result_id": "SEG01_visual_symbolic_pexels_1",
+    "segment_id": "SEG01",
+    "query_id": "SEG01_visual_symbolic",
+    "query_type": "visual_symbolic",
+    "source_name": "pexels",
+    "result_type": "video",
+    "title": "Ritual stock clip",
+    "url": "https://example.com/pexels/measurable-outrage-platforms-people-outrage-outrage-symbolic/clip-1",
+    "snippet": "Short b-roll clip suitable for pacing, texture, and scene transitions.",
+    "creator": "Pexels Mock",
+    "license": "Mock Use Only",
+    "published_at": null,
+    "score": 4.5,
+    "tags": [],
+    "raw_payload": {
+      "mock": true,
+      "connector": "pexels"
+    }
+  },
+  {
+    "result_id": "SEG01_platform_specific_pexels_1",
+    "segment_id": "SEG01",
+    "query_id": "SEG01_platform_specific",
+    "query_type": "platform_specific",
+    "source_name": "pexels",
+    "result_type": "video",
+    "title": "Ritual stock clip",
+    "url": "https://example.com/pexels/platforms-people-outrage-outrage-editorial-visual-reference/clip-1",
+    "snippet": "Short b-roll clip suitable for pacing, texture, and scene transitions.",
+    "creator": "Pexels Mock",
+    "license": "Mock Use Only",
+    "published_at": null,
+    "score": 4.5,
+    "tags": [],
+    "raw_payload": {
+      "mock": true,
+      "connector": "pexels"
+    }
+  },
+  {
+    "result_id": "SEG01_visual_literal_unsplash_1",
+    "segment_id": "SEG01",
+    "query_id": "SEG01_visual_literal",
+    "query_type": "visual_literal",
+    "source_name": "unsplash",
+    "result_type": "image",
+    "title": "Ritual photograph",
+    "url": "https://example.com/unsplash/ritual-silence-platforms-people-outrage-outrage-stock-footag/photo-1",
+    "snippet": "Still image reference with clean editorial composition.",
+    "creator": "Unsplash Mock",
+    "license": "Mock Use Only",
+    "published_at": null,
+    "score": 3.5,
+    "tags": [],
+    "raw_payload": {
+      "mock": true,
+      "connector": "unsplash"
+    }
+  },
+  {
+    "result_id": "SEG01_visual_literal_pexels_2",
+    "segment_id": "SEG01",
+    "query_id": "SEG01_visual_literal",
+    "query_type": "visual_literal",
+    "source_name": "pexels",
+    "result_type": "video",
+    "title": "Ritual slow motion sequence",
+    "url": "https://example.com/pexels/ritual-silence-platforms-people-outrage-outrage-stock-footag/clip-2",
+    "snippet": "Alternative clip with a more reflective pace.",
+    "creator": "Pexels Mock",
+    "license": "Mock Use Only",
+    "published_at": null,
+    "score": 3.5,
+    "tags": [],
+    "raw_payload": {
+      "mock": true,
+      "connector": "pexels"
+    }
+  },
+  {
+    "result_id": "SEG01_visual_symbolic_unsplash_2",
+    "segment_id": "SEG01",
+    "query_id": "SEG01_visual_symbolic",
+    "query_type": "visual_symbolic",
+    "source_name": "unsplash",
+    "result_type": "image",
+    "title": "Ritual in natural light",
+    "url": "https://example.com/unsplash/measurable-outrage-platforms-people-outrage-outrage-symbolic/photo-2",
+    "snippet": "Alternate still option with calmer mood and wider framing.",
+    "creator": "Unsplash Mock",
+    "license": "Mock Use Only",
+    "published_at": null,
+    "score": 3.0,
+    "tags": [],
+    "raw_payload": {
+      "mock": true,
+      "connector": "unsplash"
+    }
+  },
+  {
+    "result_id": "SEG01_platform_specific_unsplash_2",
+    "segment_id": "SEG01",
+    "query_id": "SEG01_platform_specific",
+    "query_type": "platform_specific",
+    "source_name": "unsplash",
+    "result_type": "image",
+    "title": "Ritual in natural light",
+    "url": "https://example.com/unsplash/platforms-people-outrage-outrage-editorial-visual-reference/photo-2",
+    "snippet": "Alternate still option with calmer mood and wider framing.",
+    "creator": "Unsplash Mock",
+    "license": "Mock Use Only",
+    "published_at": null,
+    "score": 3.0,
+    "tags": [],
+    "raw_payload": {
+      "mock": true,
+      "connector": "unsplash"
+    }
+  },
+  {
+    "result_id": "SEG01_visual_symbolic_unsplash_1",
+    "segment_id": "SEG01",
+    "query_id": "SEG01_visual_symbolic",
+    "query_type": "visual_symbolic",
+    "source_name": "unsplash",
+    "result_type": "image",
+    "title": "Ritual photograph",
+    "url": "https://example.com/unsplash/measurable-outrage-platforms-people-outrage-outrage-symbolic/photo-1",
+    "snippet": "Still image reference with clean editorial composition.",
+    "creator": "Unsplash Mock",
+    "license": "Mock Use Only",
+    "published_at": null,
+    "score": 1.5,
+    "tags": [],
+    "raw_payload": {
+      "mock": true,
+      "connector": "unsplash"
+    }
+  },
+  {
+    "result_id": "SEG01_visual_symbolic_pexels_2",
+    "segment_id": "SEG01",
+    "query_id": "SEG01_visual_symbolic",
+    "query_type": "visual_symbolic",
+    "source_name": "pexels",
+    "result_type": "video",
+    "title": "Ritual slow motion sequence",
+    "url": "https://example.com/pexels/measurable-outrage-platforms-people-outrage-outrage-symbolic/clip-2",
+    "snippet": "Alternative clip with a more reflective pace.",
+    "creator": "Pexels Mock",
+    "license": "Mock Use Only",
+    "published_at": null,
+    "score": 1.5,
+    "tags": [],
+    "raw_payload": {
+      "mock": true,
+      "connector": "pexels"
+    }
+  },
+  {
+    "result_id": "SEG01_platform_specific_pexels_2",
+    "segment_id": "SEG01",
+    "query_id": "SEG01_platform_specific",
+    "query_type": "platform_specific",
+    "source_name": "pexels",
+    "result_type": "video",
+    "title": "Ritual slow motion sequence",
+    "url": "https://example.com/pexels/platforms-people-outrage-outrage-editorial-visual-reference/clip-2",
+    "snippet": "Alternative clip with a more reflective pace.",
+    "creator": "Pexels Mock",
+    "license": "Mock Use Only",
+    "published_at": null,
+    "score": 1.5,
+    "tags": [],
+    "raw_payload": {
+      "mock": true,
+      "connector": "pexels"
+    }
+  }
+]

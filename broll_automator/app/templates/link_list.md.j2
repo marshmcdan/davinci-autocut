@@ -1,0 +1,12 @@
+# {{ project.title }} Link List
+
+{% for item in grouped_results %}
+## {{ item.segment.segment_id }}
+
+{{ item.segment.text }}
+
+{% for result in item.results %}
+- [{{ result.title }}]({{ result.url }}) | {{ result.source_name }} | {{ result.result_type.value }} | score {{ result.score }}
+{% endfor %}
+
+{% endfor %}

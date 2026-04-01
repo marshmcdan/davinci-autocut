@@ -1,0 +1,62 @@
+[
+  {
+    "query_id": "SEG01_factual",
+    "segment_id": "SEG01",
+    "query_type": "factual",
+    "text": "Platforms People outrage outrage explainer background context",
+    "source_targets": [
+      "web_search",
+      "news_search",
+      "wikimedia"
+    ],
+    "notes": null
+  },
+  {
+    "query_id": "SEG01_visual_literal",
+    "segment_id": "SEG01",
+    "query_type": "visual_literal",
+    "text": "ritual silence Platforms People outrage outrage stock footage",
+    "source_targets": [
+      "unsplash",
+      "pexels",
+      "wikimedia"
+    ],
+    "notes": null
+  },
+  {
+    "query_id": "SEG01_visual_symbolic",
+    "segment_id": "SEG01",
+    "query_type": "visual_symbolic",
+    "text": "measurable outrage Platforms People outrage outrage symbolic b roll",
+    "source_targets": [
+      "unsplash",
+      "pexels"
+    ],
+    "notes": null
+  },
+  {
+    "query_id": "SEG01_context",
+    "segment_id": "SEG01",
+    "query_type": "context",
+    "text": "Platforms People outrage outrage history timeline references",
+    "source_targets": [
+      "web_search",
+      "news_search",
+      "internet_archive"
+    ],
+    "notes": null
+  },
+  {
+    "query_id": "SEG01_platform_specific",
+    "segment_id": "SEG01",
+    "query_type": "platform_specific",
+    "text": "Platforms People outrage outrage editorial visual reference",
+    "source_targets": [
+      "unsplash",
+      "pexels",
+      "wikimedia",
+      "internet_archive"
+    ],
+    "notes": null
+  }
+]

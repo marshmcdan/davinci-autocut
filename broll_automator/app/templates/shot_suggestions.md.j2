@@ -1,0 +1,23 @@
+# {{ project.title }} Shot Suggestions
+
+{% for item in suggestions %}
+## {{ item.segment_id }}
+
+Text: {{ item.segment_text }}
+
+Literal ideas:
+{% for value in item.literal %}
+- {{ value }}
+{% endfor %}
+
+Symbolic ideas:
+{% for value in item.symbolic %}
+- {{ value }}
+{% endfor %}
+
+Source-derived ideas:
+{% for value in item.source_ideas %}
+- {{ value }}
+{% endfor %}
+
+{% endfor %}
